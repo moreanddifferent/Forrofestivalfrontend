@@ -10,17 +10,16 @@
    URL: https://forro-app.com/forro-festivals/
 
 3. **Forró Festivals (forrofestivals.com)**  
-   A dedicated platform listing upcoming Forró events around the world, with specific details for festivals in Europe. The search function allows filtering by continent, type, and year.  
+   A platform for listing Forró events around the world with search functionality to filter by continent, type, and year. Note: Currently has limited listings compared to other aggregators.  
    URL: https://www.forrofestivals.com/
 
 4. **Forró pelo mundo**  
-   Provides a list of Forró festivals globally, including schedules and brief event descriptions, with several featured in European cities.  
+   A platform for Forró festivals globally with schedules and event descriptions. Note: Currently has minimal active listings; appears to be less actively maintained.  
    URL: https://forropelomundo.com/festivals
 
 5. **Forró Events**  
-   A platform to discover and promote Forró events, including European festivals, and offers resources for both dancers and organizers.  
-   URL: https://forro.events/  
-   Events page: https://forro.events/events/
+   A resource platform focused on community care, safety guidelines, and assistance for Forró organizers rather than event listings. Provides blog content, event planning support, and management services for festival organizers.  
+   URL: https://forro.events/
 
 6. **Forró Foundations – Worldwide Forró Festivals Listing**  
    Features a calendar of worldwide Forró festivals, with strong coverage in Europe and detailed listings for various cities.  
