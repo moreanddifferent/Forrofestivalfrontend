@@ -5,7 +5,7 @@ export type LocationCategory = 'coastal' | 'city' | 'intimate' | 'big-gathering'
 export interface TicketEntry {
   id: string;
   lotName: string; // "Early Bird", "Standard Tier", "Solidarity contribution", etc.
-  priceAmount?: number; // Single price
+  priceAmount?: number | null; // Single price
   priceRange?: { min: number; max: number }; // For ranges or tiers
   currency: string;
   status: TicketEntryStatus;
@@ -34,12 +34,12 @@ export interface Festival {
   startDate: string; // ISO date for filtering/sorting
   endDate: string; // ISO date
   image: string;
-  attendees: string;
+  attendees: string | null;
   ticketStatus: FestivalTicketStatus;
   passTypes: PassType[]; // Updated from ticketLots
   description: string;
   venue: string;
-  followers: number;
+  followers: number | null;
   lastUpdate: string;
   verificationStatus: 'confirmed' | 'likely' | 'unconfirmed';
   highlights: string[];
