@@ -1,5 +1,5 @@
 export type TicketEntryStatus = 'open_now' | 'opening_soon' | 'not_announced' | 'sold_out';
-export type FestivalTicketStatus = 'open' | 'opening-soon' | 'not-announced' | 'sold-out';
+export type FestivalTicketStatus = 'open_now' | 'opening_soon' | 'not_announced' | 'sold_out';
 export type LocationCategory = 'coastal' | 'city' | 'intimate' | 'big-gathering';
 
 export interface TicketEntry {
