@@ -1,0 +1,649 @@
+[
+  {
+    "id": "6d4191fc",
+    "name": "Forrozin Festiv-all-3",
+    "url": "https://forrozinfreiburg.de/events/forrozin-festiv-all-3/",
+    "location": "Freiburg",
+    "country": "Germany",
+    "dates": "February 5-8, 2026",
+    "startDate": "2026-02-05",
+    "endDate": "2026-02-08",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to all workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "A festival combining Forró, Samba de Gafieira, and Brazilian Zouk, held at Tanzhalle Freiburg.",
+    "venue": "Tanzhalle Freiburg",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "Combines three different couple dances",
+      "Welcome workshops included in every pass",
+      "Roda de Samba to start the festival"
+    ],
+    "category": "city",
+    "festivalLength": "short"
+  },
+  {
+    "id": "94aff9c7",
+    "name": "Festival Forró Léman",
+    "url": "https://gentelatina.ch/",
+    "location": "Geneva",
+    "country": "Switzerland",
+    "dates": "March 27-29, 2026",
+    "startDate": "2026-03-27",
+    "endDate": "2026-03-29",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to festival events.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "The third edition of the Forró Léman festival in Geneva, featuring live concerts, workshops, and a large Forró Jack & Jill competition.",
+    "venue": "Salle communale de Plainpalais",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "Live concerts with renowned bands",
+      "Large Forró Jack & Jill competition",
+      "International teachers and DJs"
+    ],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "48998754",
+    "name": "Forró Vinyl Festival",
+    "url": "https://www.oop-trainer.de/tucano/",
+    "location": "Zürich",
+    "country": "Switzerland",
+    "dates": "April 3-4, 2026",
+    "startDate": "2026-04-03",
+    "endDate": "2026-04-04",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "sold-out",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "sold-out-1",
+            "lotName": "Full Pass",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "sold_out"
+          }
+        ]
+      }
+    ],
+    "description": "6th edition of the Forró Vinyl Festival in Zürich.",
+    "venue": null,
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "c32a5fdd",
+    "name": "Landshut Forró Festival",
+    "url": "https://www.forro-landshut.de/",
+    "location": "Landshut",
+    "country": "Germany",
+    "dates": "May 15-17, 2026",
+    "startDate": "2026-05-15",
+    "endDate": "2026-05-17",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "open",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to 9 workshops and 3 parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "Full Pass",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "open"
+          }
+        ]
+      }
+    ],
+    "description": "Three days of dance, music, and connection in the Medieval city of Landshut.",
+    "venue": "Ladehofpl. 5",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "9 workshops with Brazilian teachers",
+      "3 parties with live music and DJs",
+      "Traditional Brazilian food"
+    ],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "f0eaa6b4",
+    "name": "Vinilo no Forró Brussels",
+    "url": "https://vinilonoforro.com/",
+    "location": "Brussels",
+    "country": "Belgium",
+    "dates": "June 12-14, 2026",
+    "startDate": "2026-06-12",
+    "endDate": "2026-06-14",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "Third edition of the Vinilo No Forró Festival in Brussels, focusing on 100% vinyl music.",
+    "venue": "La Tricoterie & The Faculty",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "100% Vinyl Music Approach",
+      "8+ Dance teachers",
+      "18+ Workshops"
+    ],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "13104676",
+    "name": "Forró Sommerfest",
+    "url": "https://forro-sommerfest.de/",
+    "location": "Regensburg",
+    "country": "Germany",
+    "dates": "July 24-26, 2026",
+    "startDate": "2026-07-24",
+    "endDate": "2026-07-26",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "open",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to 12 workshops, 3 parties, and coaching slots.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "Full Pass",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "open"
+          }
+        ]
+      }
+    ],
+    "description": "The 5th Forró Summer Festival in Regensburg.",
+    "venue": "Alte Mälzerei",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "12 workshops",
+      "3 parties",
+      "Sunday program in the city park"
+    ],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "84a3a583",
+    "name": "Miudinho Festival",
+    "url": "https://miudinho.de/",
+    "location": "Berlin",
+    "country": "Germany",
+    "dates": "August 7-9, 2026",
+    "startDate": "2026-08-07",
+    "endDate": "2026-08-09",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "open",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "Full Pass",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "open"
+          }
+        ]
+      }
+    ],
+    "description": "A high-energy weekend of Forró in Berlin featuring live music and workshops.",
+    "venue": "Malzfabrik",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "Workshops and dance parties",
+      "Live music"
+    ],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "f4b36401",
+    "name": "Forró Hannover Festival",
+    "url": "https://forro-hannover.de/",
+    "location": "Hannover",
+    "country": "Germany",
+    "dates": "September 4-6, 2026",
+    "startDate": "2026-09-04",
+    "endDate": "2026-09-06",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "Three days of workshops, concerts, and dancing in Hannover.",
+    "venue": null,
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "3 days of workshops, concerts & dancing"
+    ],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "4df2ff43",
+    "name": "Festival Sereia Barcelona",
+    "url": "https://forro.events/events/",
+    "location": "Barcelona",
+    "country": "Spain",
+    "dates": "February 6-8, 2026",
+    "startDate": "2026-02-06",
+    "endDate": "2026-02-08",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to all workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "Forró festival held in Barcelona, Spain.",
+    "venue": null,
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "likely",
+    "highlights": [],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "bc5369af",
+    "name": "Bom Demais Vinil",
+    "url": "https://peterrockclub.es",
+    "location": "Valencia",
+    "country": "Spain",
+    "dates": "February 19-22, 2026",
+    "startDate": "2026-02-19",
+    "endDate": "2026-02-22",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to all workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "First vinyl Forró festival in Spain, held during Carnival.",
+    "venue": "Peter Rock Club, Valencia",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "DJs playing exclusively vinyl",
+      "Workshops with European teachers",
+      "Outdoor activities"
+    ],
+    "category": "city",
+    "festivalLength": "short"
+  },
+  {
+    "id": "54aa2124",
+    "name": "Festival Forródiois",
+    "url": "https://helloasso.com",
+    "location": "Châtillon-en-Diois",
+    "country": "France",
+    "dates": "July 2-5, 2026",
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-05",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to all workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "€",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "Forró festival in the Drôme region, Châtillon-en-Diois.",
+    "venue": null,
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "More than 25 workshops",
+      "Live music focus",
+      "Jam sessions"
+    ],
+    "category": "intimate",
+    "festivalLength": "short"
+  },
+  {
+    "id": "eecbcce7",
+    "name": "Festival Forró de Villefranche-de-Conflent",
+    "url": "https://festivalenfrance.com",
+    "location": "Villefranche-de-Conflent",
+    "country": "France",
+    "dates": "July 11-12, 2026",
+    "startDate": "2026-07-11",
+    "endDate": "2026-07-12",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Free event.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "Free Admission",
+            "priceAmount": 0,
+            "currency": "€",
+            "status": "open"
+          }
+        ]
+      }
+    ],
+    "description": "Forró festival in a medieval fortified city.",
+    "venue": "Villefranche-de-Conflent",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "Dance initiations",
+      "Concerts of Brazilian music",
+      "Popular balls"
+    ],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "da55ecb0",
+    "name": "Forró London Festival",
+    "url": "https://forrostore.com",
+    "location": "London",
+    "country": "UK",
+    "dates": "March 19-22, 2026",
+    "startDate": "2026-03-19",
+    "endDate": "2026-03-22",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to all workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "£",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "A 4-day celebration of Brazilian Forró with live bands, top DJs, international instructors, workshops, and parties in the heart of London.",
+    "venue": "Haverstock School",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "Live bands",
+      "Top international DJs",
+      "Workshops with renowned instructors",
+      "White Party"
+    ],
+    "category": "city",
+    "festivalLength": "short"
+  },
+  {
+    "id": "02148d88",
+    "name": "Mini Forró Festival Oslo",
+    "url": "https://universe.com",
+    "location": "Oslo",
+    "country": "Norway",
+    "dates": "March 13-14, 2026",
+    "startDate": "2026-03-13",
+    "endDate": "2026-03-14",
+    "image": "",
+    "attendees": "150 dancers",
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "NOK",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "Two days of forró in Oslo featuring workshops, parties, and live music with an international team of teachers.",
+    "venue": "Riksscenen",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "Live concert with Forró de KA",
+      "Workshops with international teachers",
+      "Parties with live bands and DJs"
+    ],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "b7d987b7",
+    "name": "Alegria do Norte 2026",
+    "url": "https://forropelomundo.com",
+    "location": "Stockholm",
+    "country": "Sweden",
+    "dates": "July 3-5, 2026",
+    "startDate": "2026-07-03",
+    "endDate": "2026-07-05",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to all workshops and parties.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "SEK",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "A celebration of Brazilian culture and Forró in the heart of Stockholm, featuring workshops, live music, and DJs during the Nordic summer.",
+    "venue": null,
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "Workshops with international artists",
+      "Vibrant parties",
+      "Live music and DJs"
+    ],
+    "category": "city",
+    "festivalLength": "weekend"
+  },
+  {
+    "id": "51c68695",
+    "name": "Forró à Beira Mar Festival",
+    "url": "https://forrobythesea.co.uk",
+    "location": "Brighton",
+    "country": "UK",
+    "dates": "July 16-19, 2026",
+    "startDate": "2026-07-16",
+    "endDate": "2026-07-19",
+    "image": "",
+    "attendees": null,
+    "ticketStatus": "not-announced",
+    "passTypes": [
+      {
+        "id": "full-pass",
+        "name": "Full Pass",
+        "description": "Access to 4 parties and all workshops.",
+        "ticketEntries": [
+          {
+            "id": "tbd-1",
+            "lotName": "To Be Announced",
+            "priceAmount": null,
+            "currency": "£",
+            "status": "not_announced"
+          }
+        ]
+      }
+    ],
+    "description": "Four days filled with forró energy in Brighton, featuring workshops, live bands, and parties on the iconic bandstand.",
+    "venue": "Brighton Bandstand and various venues",
+    "followers": null,
+    "lastUpdate": "April 3, 2026",
+    "verificationStatus": "confirmed",
+    "highlights": [
+      "Workshops with passionate teachers",
+      "Live bands",
+      "Dancing on Brighton's iconic bandstand",
+      "Sea-side atmosphere"
+    ],
+    "category": "coastal",
+    "festivalLength": "short"
+  }
+]
